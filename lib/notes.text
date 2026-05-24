@@ -1,0 +1,30 @@
+//create new folder named server
+PS C:\Users\admin\Desktop\flutter project\new\perplexity_clone> `cd server`
+
+//add virtual environment
+PS C:\Users\admin\Desktop\flutter project\new\perplexity_clone\server> python -m venv venv
+
+// change policy
+PS C:\Users\admin\Desktop\flutter project\new\perplexity_clone\server> Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+
+//Activate venv
+PS C:\Users\admin\Desktop\flutter project\new\perplexity_clone\server> .\venv\Scripts\Activate
+
+now creates main.py file in server folder and write temperary hello world code
+(venv) PS C:\Users\admin\Desktop\flutter project\new\perplexity_clone\server> python main.py
+hello  // you will get output
+
+now install fastapi package 
+(venv) PS C:\Users\admin\Desktop\flutter project\new\perplexity_clone\server> pip install fastapi
+
+install fastapi[standard]
+(venv) PS C:\Users\admin\Desktop\flutter project\new\perplexity_clone\server> pip install "fastapi[standard]"
+
+// start server 
+note in instance "app" is required to run app
+(venv) PS C:\Users\admin\Desktop\flutter project\new\perplexity_clone\server> fastapi dev main.py
+
+fastapi dev main.py
+
+
+add __init__.py and delete __pycache__ directories inside pydantic_models/ and the server/ folder:
